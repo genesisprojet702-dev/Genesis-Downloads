@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T12:55:30.795Z",
+  "updatedAt": "2027-01-02T13:46:01.683Z",
   "channels": {
     "beta": {
       "version": "1.0.0-beta.1",
-      "publishedAt": "2027-01-02T12:53:52.519Z",
-      "notes": "Première BETA publique de Genesis AI pour Windows x64 et macOS (arm64/x64). Windows non signé Authenticode (SmartScreen), macOS ad-hoc non notarié, Android temporairement en pause.",
+      "publishedAt": "2027-01-02T13:45:41.272Z",
+      "notes": "fix(publish): remplace les assets existants d'une release publiée",
       "releaseUrl": "https://github.com/genesisprojet702-dev/Genesis-Downloads/releases/tag/native-v1.0.0-beta.1",
       "platforms": {
         "windows": {
           "x64": {
             "url": "https://github.com/genesisprojet702-dev/Genesis-Downloads/releases/download/native-v1.0.0-beta.1/GenesisAI-1.0.0-beta.1-Windows-x64-Setup.exe",
-            "sha256": "f1f885cacd5142ab2b1f727e18cfe142ce345191890c1b50d4bf315ab0dfe93c",
-            "size": 160232221
+            "sha256": "a55cec7b7ae8122900a2e5b00d4a2a6d9d88dd82abda44bfbbb30f20aa1a8f64",
+            "size": 158493714
           }
         },
         "macos": {
           "arm64": {
             "url": "https://github.com/genesisprojet702-dev/Genesis-Downloads/releases/download/native-v1.0.0-beta.1/GenesisAI-1.0.0-beta.1-macOS-arm64.dmg",
-            "sha256": "b279ad7403b5973392200cd88d1281522bdce1100e83fed2052267f34a398a91",
-            "size": 134849810
+            "sha256": "cd64e288a92d954d0e77526360bc5997b6ae9c3786cc1bccb591d99be77c2b9e",
+            "size": 131591014
           },
           "x64": {
             "url": "https://github.com/genesisprojet702-dev/Genesis-Downloads/releases/download/native-v1.0.0-beta.1/GenesisAI-1.0.0-beta.1-macOS-x64.dmg",
-            "sha256": "e67259e5d71981b50ae864d92bdb895223c43ee4ab801896943878d4cea9bf8d",
-            "size": 141959677
+            "sha256": "aeb4951b09f945ca9f0202b757f9ef4319353fe3b983778ad546565680437f74",
+            "size": 139089866
           }
         }
       }
