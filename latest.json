@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T12:54:35.989Z",
+  "updatedAt": "2027-01-02T12:55:30.795Z",
   "channels": {
     "beta": {
       "version": "1.0.0-beta.1",
       "publishedAt": "2027-01-02T12:53:52.519Z",
-      "notes": "fix(publish): valide le trailer koly des DMG UDZO et documente la BETA non signée\n\n- Vérifie la signature 'koly' dans les 512 derniers octets des DMG (format UDZO)\n- Met à jour le test de dry-run en conséquence\n- Documente l'absence de signature Authenticode sur la première BETA Windows",
+      "notes": "Première BETA publique de Genesis AI pour Windows x64 et macOS (arm64/x64). Windows non signé Authenticode (SmartScreen), macOS ad-hoc non notarié, Android temporairement en pause.",
       "releaseUrl": "https://github.com/genesisprojet702-dev/Genesis-Downloads/releases/tag/native-v1.0.0-beta.1",
       "platforms": {
         "windows": {
