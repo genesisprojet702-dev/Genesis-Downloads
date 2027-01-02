@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T13:46:01.683Z",
+  "updatedAt": "2027-01-02T13:46:46.839Z",
   "channels": {
     "beta": {
       "version": "1.0.0-beta.1",
       "publishedAt": "2027-01-02T13:45:41.272Z",
-      "notes": "fix(publish): remplace les assets existants d'une release publiée",
+      "notes": "Première BETA publique de Genesis AI pour Windows x64 et macOS (arm64/x64). Windows non signé Authenticode (SmartScreen), macOS ad-hoc non notarié, Android temporairement en pause.",
       "releaseUrl": "https://github.com/genesisprojet702-dev/Genesis-Downloads/releases/tag/native-v1.0.0-beta.1",
       "platforms": {
         "windows": {
