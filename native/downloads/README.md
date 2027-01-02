@@ -13,6 +13,8 @@ Les fichiers se trouvent dans l’onglet **[Releases](../../releases)** :
 | macOS | Intel (x64) | `GenesisAI-<version>-macOS-x64.dmg` |
 | Android | universel | `GenesisAI-<version>-Android-universal.apk` |
 
+> **BETA actuelle (`native-v1.0.0-beta.1`)** : seuls Windows x64 et macOS (arm64/x64) sont publiés. La compilation Android est temporairement en pause ; aucun APK n’est inclus dans cette Release.
+
 - **Manifeste de mises à jour** : [`latest.json`](https://raw.githubusercontent.com/genesisprojet702-dev/Genesis-Downloads/main/latest.json)
 - **Guide détaillé** : [`INSTALL.md`](INSTALL.md)
 
@@ -35,6 +37,8 @@ Les fichiers se trouvent dans l’onglet **[Releases](../../releases)** :
 
 ### Android
 
+> La compilation Android est temporairement en pause ; aucun APK n’est publié dans la BETA actuelle. Les étapes ci-dessous s’appliquent aux futures versions Android.
+
 1. Télécharger `GenesisAI-<version>-Android-universal.apk`.
 2. Autoriser l’installation depuis cette source dans les réglages Android si le système le demande.
 3. Ouvrir le fichier pour installer l’application (Android 7.0 ou version ultérieure).
@@ -46,8 +50,9 @@ Chaque Release indique les tailles et empreintes **SHA-256** des fichiers. Elles
 
 ```powershell
 Get-FileHash .\GenesisAI-<version>-Windows-x64-Setup.exe -Algorithm SHA256
-Get-AuthenticodeSignature .\GenesisAI-<version>-Windows-x64-Setup.exe
 ```
+
+> Les builds BETA Windows ne sont pas signés Authenticode : `Get-AuthenticodeSignature` ne retournera pas de statut `Valid`.
 
 ```bash
 shasum -a 256 GenesisAI-<version>-macOS-arm64.dmg
