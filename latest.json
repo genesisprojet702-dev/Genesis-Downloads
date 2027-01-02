@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2027-01-02T12:54:35.989Z",
+  "channels": {
+    "beta": {
+      "version": "1.0.0-beta.1",
+      "publishedAt": "2027-01-02T12:53:52.519Z",
+      "notes": "fix(publish): valide le trailer koly des DMG UDZO et documente la BETA non signée\n\n- Vérifie la signature 'koly' dans les 512 derniers octets des DMG (format UDZO)\n- Met à jour le test de dry-run en conséquence\n- Documente l'absence de signature Authenticode sur la première BETA Windows",
+      "releaseUrl": "https://github.com/genesisprojet702-dev/Genesis-Downloads/releases/tag/native-v1.0.0-beta.1",
+      "platforms": {
+        "windows": {
+          "x64": {
+            "url": "https://github.com/genesisprojet702-dev/Genesis-Downloads/releases/download/native-v1.0.0-beta.1/GenesisAI-1.0.0-beta.1-Windows-x64-Setup.exe",
+            "sha256": "f1f885cacd5142ab2b1f727e18cfe142ce345191890c1b50d4bf315ab0dfe93c",
+            "size": 160232221
+          }
+        },
+        "macos": {
+          "arm64": {
+            "url": "https://github.com/genesisprojet702-dev/Genesis-Downloads/releases/download/native-v1.0.0-beta.1/GenesisAI-1.0.0-beta.1-macOS-arm64.dmg",
+            "sha256": "b279ad7403b5973392200cd88d1281522bdce1100e83fed2052267f34a398a91",
+            "size": 134849810
+          },
+          "x64": {
+            "url": "https://github.com/genesisprojet702-dev/Genesis-Downloads/releases/download/native-v1.0.0-beta.1/GenesisAI-1.0.0-beta.1-macOS-x64.dmg",
+            "sha256": "e67259e5d71981b50ae864d92bdb895223c43ee4ab801896943878d4cea9bf8d",
+            "size": 141959677
+          }
+        }
+      }
+    }
+  }
+}
