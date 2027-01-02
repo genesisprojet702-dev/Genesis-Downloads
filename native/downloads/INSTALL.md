@@ -51,6 +51,8 @@ Un build interne non publié peut être non signé ; dans ce cas SmartScreen peu
 
 ## Android
 
+> La compilation Android est temporairement en pause ; aucun APK n’est publié dans la BETA actuelle (`native-v1.0.0-beta.1`). Les étapes ci-dessous s’appliquent aux futures versions Android.
+
 1. Télécharger `GenesisAI-<version>-Android-universal.apk`.
 2. Autoriser l’installation d’applications depuis le navigateur ou le gestionnaire de fichiers utilisé.
 3. Ouvrir l’APK et confirmer l’installation (Android 7.0 minimum).
